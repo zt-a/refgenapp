@@ -1,0 +1,50 @@
+export default {
+  translation: {
+    common: {
+      loading: 'Загрузка...',
+    },
+    tabs: {
+      library: 'Библиотека',
+      generate: 'Создать',
+      settings: 'Настройки',
+    },
+    library: {
+      title: 'Библиотека',
+      search: 'Поиск',
+      loadMore: 'Загрузить ещё',
+    },
+    generate: {
+      title: 'RefGen',
+      subtitle: 'ИИ для академических работ',
+      placeholder: 'Опишите тему эссе...',
+      pages: 'Страниц',
+      pagesLabel: 'Страница',
+      language: 'Язык',
+      generate: 'Создать эссе',
+      generating: 'Создание...',
+      analyzing: 'Анализ запроса...',
+      gathering: 'Поиск источников...',
+      structuring: 'Структурирование...',
+      refining: 'Улучшение текста...',
+      finalPolishing: 'Финальная обработка...',
+    },
+    settings: {
+      title: 'Настройки',
+      preferences: 'Предпочтения',
+      darkMode: 'Тёмная тема',
+      fontSize: 'Размер шрифта',
+      notifications: 'Уведомления',
+      language: 'Язык',
+      account: 'Аккаунт',
+      privacy: 'Конфиденциальность',
+      history: 'История генераций',
+      signOut: 'Выйти',
+      version: 'RefGen v2.4.0 (Build 8902)',
+    },
+    languages: {
+      english: 'English',
+      russian: 'Русский',
+      kyrgyz: 'Кыргызча',
+    },
+  },
+};
